@@ -1,8 +1,12 @@
 # KhoSim 3D
 
-Ứng dụng web mô phỏng 3D hoạt động nhập, lưu và xuất kho, chạy theo dữ liệu Excel. Dùng trong giảng dạy logistics. Đi kèm bài báo "Mô hình số 3D kho vận dựa trên dữ liệu phục vụ giảng dạy logistics: phát triển có AI hỗ trợ và thực nghiệm kịch bản" (AI4Industry 2026).
+Ứng dụng web mô phỏng 3D hoạt động nhập, lưu và xuất kho, chạy theo dữ liệu Excel. Dùng trong giảng dạy logistics. Đi kèm bài báo "Mô hình số 3D kho vận dựa trên dữ liệu phục vụ giảng dạy logistics: phát triển có AI hỗ trợ và thực nghiệm kịch bản".
 
-> **Trạng thái kho lưu trữ: riêng tư (private).** Tác giả duyệt xong mới chuyển sang công khai (Settings → General → Danger Zone → Change visibility). Chưa có giấy phép; chọn giấy phép trước khi công khai.
+> **Trạng thái kho lưu trữ: riêng tư (private).**
+
+**Tác giả:** Thiều Quang Trung · Email: [thieutrung@gmail.com](mailto:thieutrung@gmail.com)
+
+**Giấy phép:** MIT — xem tệp [LICENSE](LICENSE).
 
 ## Chạy ứng dụng
 
