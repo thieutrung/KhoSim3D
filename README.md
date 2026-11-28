@@ -36,7 +36,7 @@ Ngoài ứng dụng, kho lưu trữ còn có bộ công cụ chạy mô phỏng 
 KhoSim3D/
 ├── WMS_Sim_3D.html              # Ứng dụng (toàn bộ giao diện và lõi mô phỏng)
 ├── WMS_Sim_3D_du_lieu_mau.xlsx  # Dữ liệu mẫu ba kho
-├── run_all.sh                   # Chạy lại toàn bộ thực nghiệm         
+├── run_all.sh                   # Chạy lại toàn bộ thực nghiệm
 ├── headless/                    # Chạy lõi mô phỏng không giao diện bằng Node.js
 ├── simpy_check/                 # Mô hình SimPy độc lập để đối chiếu
 ├── figures/                     # Script vẽ và ảnh Hình 5, Hình 6
