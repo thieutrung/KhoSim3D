@@ -1,0 +1,4 @@
+node_modules/
+headless/core.mjs
+headless/core_patched.mjs
+__pycache__/
