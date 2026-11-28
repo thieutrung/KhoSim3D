@@ -2,7 +2,7 @@
 
 Ứng dụng web mô phỏng 3D hoạt động nhập, lưu và xuất kho, chạy theo dữ liệu Excel. Dùng trong giảng dạy logistics: người học thấy xe tải vào cổng, chờ cửa bãi, xe nâng bốc dỡ pallet lên kệ hoặc xuống xe, kèm các chỉ số vận hành cập nhật theo thời gian.
 
-Kho lưu trữ này đi kèm bài báo "Mô hình số 3D kho vận dựa trên dữ liệu phục vụ giảng dạy logistics: phát triển có AI hỗ trợ và thực nghiệm kịch bản". Ngoài ứng dụng, kho chứa đầy đủ mã và kết quả để tái hiện các bảng, hình trong bài báo.
+Ngoài ứng dụng, kho lưu trữ còn có bộ công cụ chạy mô phỏng không giao diện, mô hình SimPy độc lập để đối chiếu và kết quả thực nghiệm (quét số xe nâng, kịch bản cao điểm, độ nhạy thời gian thao tác) để kiểm chứng và tái hiện các số liệu.
 
 > **Trạng thái kho lưu trữ: riêng tư (private).**
 
