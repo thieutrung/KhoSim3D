@@ -16,7 +16,7 @@ Ngoài ứng dụng, kho lưu trữ còn có bộ công cụ chạy mô phỏng 
 2. [Cấu trúc thư mục](#cấu-trúc-thư-mục)
 3. [Chạy ứng dụng](#chạy-ứng-dụng)
 4. [Dữ liệu đầu vào (Excel)](#dữ-liệu-đầu-vào-excel)
-5. [Tái hiện số liệu của bài báo](#tái-hiện-số-liệu-của-bài-báo)
+5. [Tái hiện số liệu thực nghiệm](#tái-hiện-số-liệu-thực-nghiệm)
 6. [Định nghĩa các chỉ số](#định-nghĩa-các-chỉ-số)
 7. [Giới hạn và lưu ý](#giới-hạn-và-lưu-ý)
 
@@ -36,7 +36,7 @@ Ngoài ứng dụng, kho lưu trữ còn có bộ công cụ chạy mô phỏng 
 KhoSim3D/
 ├── WMS_Sim_3D.html              # Ứng dụng (toàn bộ giao diện và lõi mô phỏng)
 ├── WMS_Sim_3D_du_lieu_mau.xlsx  # Dữ liệu mẫu ba kho
-├── run_all.sh                   # Chạy lại toàn bộ thực nghiệm của bài báo
+├── run_all.sh                   # Chạy lại toàn bộ thực nghiệm         
 ├── headless/                    # Chạy lõi mô phỏng không giao diện bằng Node.js
 ├── simpy_check/                 # Mô hình SimPy độc lập để đối chiếu
 ├── figures/                     # Script vẽ và ảnh Hình 5, Hình 6
@@ -71,7 +71,7 @@ Quy ước:
 - Giờ ghi dạng `hh:mm`, ngày dạng `dd/mm/yyyy`.
 - Vị trí kệ dạng `A-01-1`: dãy A–C, khoang 01–20, tầng 1–3.
 
-## Tái hiện số liệu của bài báo
+## Tái hiện số liệu thực nghiệm
 
 ### Yêu cầu
 
